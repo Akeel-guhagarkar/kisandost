@@ -1,0 +1,290 @@
+{
+  "languages": {
+    "english": {
+      "welcome_message": "Welcome to Kisan Dost! I am your AI agricultural assistant. Please choose your preferred language.",
+      "language_selection": "Please choose your preferred language",
+      "thank_you_language": "Thank you for selecting English. Let me help you with registration.",
+      "registration_help": "Come, I will help you with the registration",
+      "introduction_message": "Hello, I am your Kisan Dost, an AI agent. I can give you information related to government schemes, NGOs, and bank schemes and loans.",
+      "schemes_intro": "Here are some government schemes for your selected crops. Here are some current schemes and upcoming schemes.",
+      "ngos_intro": "Here are some NGOs that always help the farmers.",
+      "banks_intro": "Here are some bank schemes and loans.",
+      "feedback_request": "How do you like our services? You can text it or voice it also.",
+      "registration_form": {
+        "personal_information": "Personal Information",
+        "full_name": "Full Name",
+        "full_name_placeholder": "Enter your full name",
+        "mobile_number": "Mobile Number",
+        "mobile_number_placeholder": "10-digit mobile number for SMS updates",
+        "preferred_language": "Preferred Language",
+        "location_information": "Location Information",
+        "state": "State",
+        "state_placeholder": "Select State",
+        "district": "District",
+        "district_placeholder": "Select District",
+        "village_tehsil": "Village/Tehsil",
+        "village_tehsil_placeholder": "Enter your village or tehsil",
+        "farming_information": "Farming Information",
+        "land_size": "Land Size (in acres)",
+        "land_size_placeholder": "Enter land size in acres",
+        "primary_crops": "Primary Crops",
+        "voice_input": "Voice Input",
+        "speak_now": "Speak now...",
+        "listening": "Listening...",
+        "voice_not_supported": "Voice input not supported in this browser"
+      }
+    },
+    "hindi": {
+      "welcome_message": "किसान दोस्त में आपका स्वागत है! मैं आपका AI कृषि सहायक हूं। कृपया अपनी पसंदीदा भाषा चुनें।",
+      "language_selection": "कृपया अपनी पसंदीदा भाषा चुनें",
+      "thank_you_language": "हिंदी चुनने के लिए धन्यवाद। मैं आपको पंजीकरण में मदद करूंगा।",
+      "registration_help": "आइए, मैं आपको पंजीकरण में मदत करूंगा",
+      "introduction_message": "नमस्ते, मैं आपका किसान दोस्त हूं, एक AI एजेंट। मैं आपको सरकारी योजनाओं, NGOs, और बैंक योजनाओं और ऋणों की जानकारी दे सकता हूं।",
+      "schemes_intro": "यहां आपकी चुनी गई फसलों के लिए कुछ सरकारी योजनाएं हैं। यहां कुछ वर्तमान योजनाएं और आगामी योजनाएं हैं।",
+      "ngos_intro": "यहां कुछ NGOs हैं जो हमेशा किसानों की मदद करती हैं।",
+      "banks_intro": "यहां कुछ बैंक योजनाएं और ऋण हैं।",
+      "feedback_request": "आपको हमारी सेवाएं कैसी लगीं? आप इसे टेक्स्ट या आवाज में भी बता सकते हैं।",
+      "registration_form": {
+        "personal_information": "व्यक्तिगत जानकारी",
+        "full_name": "पूरा नाम",
+        "full_name_placeholder": "अपना पूरा नाम दर्ज करें",
+        "mobile_number": "मोबाइल नंबर",
+        "mobile_number_placeholder": "SMS अपडेट के लिए 10 अंकों का मोबाइल नंबर",
+        "preferred_language": "पसंदीदा भाषा",
+        "location_information": "स्थान की जानकारी",
+        "state": "राज्य",
+        "state_placeholder": "राज्य चुनें",
+        "district": "जिला",
+        "district_placeholder": "जिला चुनें",
+        "village_tehsil": "गांव/तहसील",
+        "village_tehsil_placeholder": "अपना गांव या तहसील दर्ज करें",
+        "farming_information": "खेती की जानकारी",
+        "land_size": "भूमि का आकार (एकड़ में)",
+        "land_size_placeholder": "एकड़ में भूमि का आकार दर्ज करें",
+        "primary_crops": "मुख्य फसलें",
+        "voice_input": "आवाज़ इनपुट",
+        "speak_now": "अब बोलें...",
+        "listening": "सुन रहा हूँ...",
+        "voice_not_supported": "इस ब्राउज़र में आवाज़ इनपुट समर्थित नहीं है"
+      }
+    },
+    "marathi": {
+      "welcome_message": "किसान मित्रामध्ये तुमचे स्वागत आहे! मी तुमचा AI कृषी सहायक आहे. कृपया तुमची पसंतीची भाषा निवडा.",
+      "language_selection": "कृपया तुमची पसंतीची भाषा निवडा",
+      "thank_you_language": "मराठी निवडल्याबद्दल धन्यवाद. मी तुम्हाला नोंदणीमध्ये मदत करेन.",
+      "registration_help": "या, मी तुम्हाला नोंदणीमध्ये मदत करेन",
+      "introduction_message": "नमस्कार, मी तुमचा किसान मित्र आहे, एक AI एजेंट. मी तुम्हाला सरकारी योजना, NGOs, आणि बँक योजना आणि कर्जाची माहिती देऊ शकतो.",
+      "schemes_intro": "येथे तुमच्या निवडलेल्या पिकांसाठी काही सरकारी योजना आहेत. येथे काही वर्तमान योजना आणि आगामी योजना आहेत.",
+      "ngos_intro": "येथे काही NGOs आहेत ज्या नेहमी शेतकऱ्यांना मदत करतात.",
+      "banks_intro": "येथे काही बँक योजना आणि कर्जे आहेत.",
+      "feedback_request": "तुम्हाला आमच्या सेवा कशा वाटल्या? तुम्ही ते मजकूर किंवा आवाजातही सांगू शकता.",
+      "registration_form": {
+        "personal_information": "वैयक्तिक माहिती",
+        "full_name": "संपूर्ण नाव",
+        "full_name_placeholder": "तुमचे संपूर्ण नाव टाका",
+        "mobile_number": "मोबाइल नंबर",
+        "mobile_number_placeholder": "SMS अपडेटसाठी 10 अंकी मोबाइल नंबर",
+        "preferred_language": "पसंतीची भाषा",
+        "location_information": "स्थानाची माहिती",
+        "state": "राज्य",
+        "state_placeholder": "राज्य निवडा",
+        "district": "जिल्हा",
+        "district_placeholder": "जिल्हा निवडा",
+        "village_tehsil": "गाव/तहसील",
+        "village_tehsil_placeholder": "तुमचे गाव किंवा तहसील टाका",
+        "farming_information": "शेतीची माहिती",
+        "land_size": "जमिनीचा आकार (एकरात)",
+        "land_size_placeholder": "एकरात जमिनीचा आकार टाका",
+        "primary_crops": "मुख्य पिके",
+        "voice_input": "आवाज इनपुट",
+        "speak_now": "आता बोला...",
+        "listening": "ऐकत आहे...",
+        "voice_not_supported": "या ब्राउझरमध्ये आवाज इनपुट समर्थित नाही"
+      }
+    }
+  },
+  "government_schemes": {
+    "current": [
+      {
+        "name": "Pradhan Mantri Fasal Bima Yojana",
+        "description": "Crop insurance scheme providing financial support to farmers in case of crop failure",
+        "benefits": "Coverage against crop loss due to natural calamities",
+        "eligibility": "All farmers growing notified crops in notified areas",
+        "documents": ["Aadhaar Card", "Land Records", "Sowing Certificate", "Bank Account"],
+        "apply_url": "https://pmfby.gov.in",
+        "crops": ["all"]
+      },
+      {
+        "name": "Kisan Credit Card",
+        "description": "Credit facility for farmers to meet agricultural and allied activities",
+        "benefits": "Credit up to Rs. 3 lakh at subsidized interest rates",
+        "eligibility": "Farmers engaged in agriculture and allied activities",
+        "documents": ["Aadhaar Card", "Land Records", "Income Certificate"],
+        "apply_url": "https://pmkisan.gov.in/kcc",
+        "crops": ["all"]
+      },
+      {
+        "name": "PM-KISAN",
+        "description": "Direct income support to farmers",
+        "benefits": "₹6000 per year in 3 installments",
+        "eligibility": "All landholding farmers",
+        "documents": ["Aadhaar Card", "Bank Account Details", "Land Records"],
+        "apply_url": "https://pmkisan.gov.in",
+        "crops": ["all"]
+      },
+      {
+        "name": "Soil Health Card Scheme",
+        "description": "Provides soil health information to farmers",
+        "benefits": "Free soil testing and recommendations",
+        "eligibility": "All farmers",
+        "documents": ["Aadhaar Card", "Land Records"],
+        "apply_url": "https://soilhealth.dac.gov.in",
+        "crops": ["all"]
+      }
+    ],
+    "upcoming": [
+      {
+        "name": "Digital Agriculture Mission",
+        "description": "Technology adoption in farming",
+        "benefits": "Subsidized digital tools and training",
+        "eligibility": "Progressive farmers",
+        "documents": ["Aadhaar Card", "Farmer Certificate"],
+        "apply_url": "#",
+        "crops": ["all"]
+      },
+      {
+        "name": "Organic Farming Promotion",
+        "description": "Support for organic farming practices",
+        "benefits": "Certification support and premium pricing",
+        "eligibility": "Farmers willing to adopt organic practices",
+        "documents": ["Aadhaar Card", "Land Records", "Training Certificate"],
+        "apply_url": "#",
+        "crops": ["all"]
+      }
+    ]
+  },
+  "ngos": [
+    {
+      "name": "Bharatiya Agri Development Foundation",
+      "service": "Agricultural Training & Equipment Support",
+      "location": "Maharashtra, India",
+      "contact": "9876543210",
+      "description": "Provides comprehensive agricultural training and modern equipment support to farmers across Maharashtra. Offers subsidized machinery rental and technical guidance."
+    },
+    {
+      "name": "Rural Farmers Welfare Society",
+      "service": "Financial Aid & Loan Support",
+      "location": "Punjab, India",
+      "contact": "9876543211",
+      "description": "Provides low-interest loans and financial assistance to small and marginal farmers. Offers crop insurance guidance and emergency financial support."
+    },
+    {
+      "name": "Sustainable Agriculture Foundation",
+      "service": "Organic Farming & Certification",
+      "location": "Karnataka, India",
+      "contact": "9876543212",
+      "description": "Promotes sustainable organic farming practices and provides certification support. Offers training in natural farming methods and market linkages."
+    },
+    {
+      "name": "Farmer Education Trust",
+      "service": "Digital Literacy & Technology",
+      "location": "Gujarat, India",
+      "contact": "9876543213",
+      "description": "Provides digital literacy training to farmers and introduces modern agricultural technologies. Offers smartphone-based farming guidance and weather updates."
+    },
+    {
+      "name": "Women Farmers Collective",
+      "service": "Women Empowerment & Training",
+      "location": "Rajasthan, India",
+      "contact": "9876543214",
+      "description": "Empowers women farmers through skill development programs and provides support for women-led agricultural enterprises and self-help groups."
+    }
+  ],
+  "bank_services": {
+    "schemes": [
+      {
+        "bank": "SBI",
+        "name": "Kisan Credit Card (KCC Scheme)",
+        "purpose": "Crop production & allied activities",
+        "benefits": "Low interest, government subsidy, flexible credit",
+        "documents": ["Aadhaar", "Land record", "Bank passbook"],
+        "loan_limit": "Up to ₹3 lakh",
+        "interest_rate": "7% per annum",
+        "apply_url": "https://www.sbi.co.in"
+      },
+      {
+        "bank": "HDFC Bank",
+        "name": "Agri Term Loan",
+        "purpose": "Purchase of agricultural equipment and machinery",
+        "benefits": "Quick processing, competitive rates, flexible repayment",
+        "documents": ["Aadhaar", "PAN", "Income proof", "Land documents"],
+        "loan_limit": "Up to ₹50 lakh",
+        "interest_rate": "8.5% per annum",
+        "apply_url": "https://www.hdfcbank.com"
+      },
+      {
+        "bank": "ICICI Bank",
+        "name": "Crop Loan Scheme",
+        "purpose": "Short-term financing for crop cultivation",
+        "benefits": "Seasonal financing, government subsidy available",
+        "documents": ["Aadhaar", "Land records", "Previous loan records"],
+        "loan_limit": "Based on crop and area",
+        "interest_rate": "7.5% per annum",
+        "apply_url": "https://www.icicibank.com"
+      }
+    ],
+    "loans": [
+      {
+        "bank": "SBI",
+        "name": "Agriculture Gold Loan",
+        "description": "Loan against gold for agricultural purposes",
+        "loan_limit": "Up to ₹25 lakh",
+        "tenure": "Up to 36 months",
+        "documents": ["Aadhaar", "PAN", "Gold item details"],
+        "interest_rate": "9.5% per annum",
+        "apply_url": "https://www.sbi.co.in"
+      },
+      {
+        "bank": "HDFC Bank",
+        "name": "Kisan Overdraft",
+        "description": "Overdraft facility for immediate agricultural needs",
+        "loan_limit": "Up to ₹10 lakh",
+        "tenure": "12 months renewable",
+        "documents": ["Aadhaar", "Bank statements", "Land records"],
+        "interest_rate": "10% per annum",
+        "apply_url": "https://www.hdfcbank.com"
+      },
+      {
+        "bank": "ICICI Bank",
+        "name": "Farm Equipment Loan",
+        "description": "Financing for tractors and agricultural equipment",
+        "loan_limit": "Up to ₹75 lakh",
+        "tenure": "Up to 7 years",
+        "documents": ["Aadhaar", "Income proof", "Quotation of equipment"],
+        "interest_rate": "9% per annum",
+        "apply_url": "https://www.icicibank.com"
+      },
+      {
+        "bank": "Punjab National Bank",
+        "name": "Dairy Development Loan",
+        "description": "Financing for dairy farming and cattle purchase",
+        "loan_limit": "Up to ₹20 lakh",
+        "tenure": "Up to 5 years",
+        "documents": ["Aadhaar", "Project report", "Land records"],
+        "interest_rate": "8.75% per annum",
+        "apply_url": "https://www.pnbindia.in"
+      }
+    ]
+  },
+  "crops": [
+    "wheat",
+    "rice", 
+    "cotton",
+    "sugarcane",
+    "maize",
+    "soybean",
+    "pulses",
+    "vegetables",
+    "fruits"
+  ]
+}
